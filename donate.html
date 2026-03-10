@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Donate Food - FoodShare</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay">
+  <div class="form-box">
+    <h1>Donate Biryani 🍛</h1>
+    <form id="donationForm">
+      <input type="text" id="name" placeholder="Restaurant / Event Name" required>
+      <input type="text" id="location" placeholder="Location" required>
+      <select id="category" onchange="checkCategory()" required>
+        <option value="">Select Food Category</option>
+        <option>Veg</option>
+        <option>Non-Veg</option>
+        <option>Packed Food</option>
+        <option>Mixed Food</option>
+        <option>Other</option>
+      </select>
+      <input type="text" id="otherFood" placeholder="Enter Food Type" style="display:none">
+      <input type="number" id="quantity" placeholder="Quantity (plates)" required>
+      <input type="text" id="contact" placeholder="Contact Number" required>
+      <input type="file" id="photo">
+      <button type="submit">Donate Food</button>
+    </form>
+  </div>
+</div>
+
+<h2 class="available">Available Donations</h2>
+<div id="donations"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
